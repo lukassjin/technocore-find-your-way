@@ -60,4 +60,4 @@ For official updates and information, follow @flop_labs.
 
 ## Live website
 
-`PASTE YOUR GITHUB PAGES LINK HERE`
+`(https://lukassjin.github.io/technocore-find-your-way/)`
