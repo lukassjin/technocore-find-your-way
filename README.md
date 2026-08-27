@@ -56,7 +56,7 @@ For official updates and information, follow @flop_labs.
 
 ## My DID
 
-`did:key:z6MkjfTeQw9U9FVkgpsGZJWoTQa8DkA4YZkcvmAu3pqu9W63`
+`did:key:z6MkjonvAiRAqn4zQcCN9TTt59hdy6XANih1C9Vo6WPCFSF6`
 
 ## Live website
 
